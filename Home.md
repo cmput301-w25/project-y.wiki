@@ -5,7 +5,7 @@ Members Present:
 - [X] Anmol
 - [X] Adwiti 
 - [X] Justin 
-- [X]Ankriti 
+- [X] Ankriti 
 
 * Met with our TA.
 
