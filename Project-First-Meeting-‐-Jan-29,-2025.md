@@ -1,5 +1,4 @@
-# First Meeting: January 29, 2025:
-Members Present: 
+### Members Present: 
 - [X] Tegen 
 - [X] Tomas, 
 - [X] Anmol
