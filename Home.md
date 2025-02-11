@@ -1,5 +1,11 @@
 # Second Meeting lab5: Feb 5, 2025
-Members Present: Tegen, Tomas, Anmol, Adwiti, Justin, Ankriti 
+Members Present: 
+- [X] Tegen 
+- [X] Tomas, 
+- [X] Anmol
+- [X] Adwiti 
+- [X] Justin 
+- [X]Ankriti 
 
 * Met with our TA.
 
