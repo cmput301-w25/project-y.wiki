@@ -1,6 +1,6 @@
 ### Members Present: 
 - [X] Tegen 
-- [X] Tomas, 
+- [X] Tomas
 - [X] Anmol
 - [X] Adwiti 
 - [X] Justin 
