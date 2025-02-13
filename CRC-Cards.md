@@ -1,9 +1,11 @@
-### Class Name
+# Models
+
+## `MoodEvent`
+
+| Responsibilities | Collaborators |
+|---|---|
+| ... | ... |
 
 
-|Responsibilities | Collaborators|
-|----------------|---------------|
-|N/A| N/A |
-|N/A| N/A |
-|N/A| N/A |
-|N/A| N/A |
+# Controllers
+# Views
