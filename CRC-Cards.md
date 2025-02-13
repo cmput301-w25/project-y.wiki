@@ -5,21 +5,28 @@
 | N/A              | N/A           |
 | N/A              | N/A           |
 
-
 # Models
 
-## `GenericMoodEventRepository`
+## `GenericModelRepository`
 | Responsibilities | Collaborators |
-
+| ---------------- | ------------- |
+| N/A              | N/A           |
+| N/A              | N/A           |
+| N/A              | N/A           |
 
 ## `MoodEvent`
-
 | Responsibilities | Collaborators |
-|---|---|
-| ... | ... |
+| ---------------- | ------------- |
+| N/A              | N/A           |
+| N/A              | N/A           |
+| N/A              | N/A           |
 
-##
-
+## `MoodEventRepository extends GenericModelRepository`
+| Responsibilities | Collaborators |
+| ---------------- | ------------- |
+| N/A              | N/A           |
+| N/A              | N/A           |
+| N/A              | N/A           |
 
 # Controllers
 # Views
