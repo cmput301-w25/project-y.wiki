@@ -1,9 +1,9 @@
 # CRC Template
 | Responsibilities | Collaborators |
 | ---------------- | ------------- |
-| N/A              | N/A           |
-| N/A              | N/A           |
-| N/A              | N/A           |
+| Store references to views | |
+| Add a view reference |            |
+| Remove a view refence |            |
 
 # Models
 
