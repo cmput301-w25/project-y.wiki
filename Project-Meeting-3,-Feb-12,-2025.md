@@ -11,10 +11,13 @@
 - Informed about the emphasis on test cases.
 - Discussed workload.
 
-### Planned for what we'll have done next week:
+### Planned for what we'll have done after reading week:
 * User login/account creation
 * General Navigation between mood following list, map, my profile
 * Model for user, mood event
 * Controller for mood following list
 * SessionManager and AuthenticationManager
-* etc
+### Delegated Roles:
+ - Tegen & Tomas: Back-End/Db
+ - Amnol & Adwiti: Geolocation
+ - Justin & Ankriti: UI/Front-End
