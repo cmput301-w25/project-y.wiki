@@ -72,7 +72,16 @@
 | Responsibilities | Collaborators |
 | ---------------- | ------------- |
 | To hash a password | SessionManager |
-| To authenticate with the database given a username and password| |
+| To authenticate with the database, given a username and password| |
 
 # Controllers
 # Views
+## `MainActivity`
+| Responsibilities | Collaborators |
+| ---------------- | ------------- |
+| To check if a participant is logged in.| SessionManager |
+|If they are not, then navigate to login/sign up activity.||
+| Otherwise, navigate to the following list activity |FollowingListActivity  |
+
+
+
