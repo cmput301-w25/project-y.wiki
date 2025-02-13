@@ -76,6 +76,10 @@
 
 # Controllers
 # Views
+## `Generic View`
+| Responsibilities | Collaborators |
+| ---------------- | ------------- |
+|To update UI when notified by the model|GenericModel|
 ## `MainActivity`
 | Responsibilities | Collaborators |
 | ---------------- | ------------- |
