@@ -20,41 +20,61 @@
 ## `Follows`
 | Responsibilities | Collaborators |
 | ---------------- | ------------- |
-| N/A | N/A |
-| N/A | |
-| N/A | |
+| To store follower and followee for every follow | |
 
+# Model Listeners
+These interfaces are implemented by views. The repository calls these methods appropriately.
+
+## Interface `MoodEventListener`
+| Responsibilities | Collaborators |
+| ---------------- | ------------- |
+| Take action when a mood event is added | `MoodEvent` |
+| Take action when a mood event is updated | |
+| Take action when a mood event is deleted | |
+
+## Interface `UserListener`
+| Responsibilities | Collaborators |
+| ---------------- | ------------- |
+| Take action when a user is added | `User` |
+| Take action when a user is updated | |
+
+## Interface `FollowsListener`
+| Responsibilities | Collaborators |
+| ---------------- | ------------- |
+| Take action when a follow is added | `Follows` |
+| Take action when a follow is deleted | |
 
 # Repositories
 
 ## `GenericRepository`
 | Responsibilities | Collaborators |
 | ---------------- | ------------- |
-| Store references to views | |
-| Add a view reference | |
-| Remove a view refence | |
+| Store references of listeners | |
+| Add a listener | |
+| Remove a listener | |
 
 ## `MoodEventRepository extends GenericRepository`
 | Responsibilities | Collaborators |
 | ---------------- | ------------- |
 | To add a mood event to the database | `MoodEvent` |
-| To remove a mood event from the database | |
+| To remove a mood event from the database | `MoodEventListener` |
 | To update a mood event in the database | |
-| To get a mood event from the database | |
+| To get mood event data from the database | |
+| Notify listeners when a mood event is added, updated, or deleted | |
 
 ## `UserRepository extends GenericRepository`
 | Responsibilities | Collaborators |
 | ---------------- | ------------- |
-| N/A | N/A |
-| N/A | |
-| N/A | |
+| To add a user to the database | `User` |
+| To update a user in the database | `UserListener` |
+| To get user data from the database | |
+| Notify listeners when a user is added or updated | |
 
 ## `FollowsRepository extends GenericRepository`
 | Responsibilities | Collaborators |
 | ---------------- | ------------- |
-| N/A | N/A |
-| N/A | |
-| N/A | |
+| To add a follow to the database | `Follows` |
+| To remove a follow from the database | `FollowsListener` |
 
 # Services
 
@@ -75,7 +95,9 @@
 | To authenticate with the database, given a username and password| |
 
 # Controllers
+
 # Views
+
 ## `Generic View`
 | Responsibilities | Collaborators |
 | ---------------- | ------------- |
