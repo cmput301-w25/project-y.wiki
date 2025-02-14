@@ -7,40 +7,15 @@
 
 # Models
 
-## `GenericModelRepository`
-| Responsibilities | Collaborators |
-| ---------------- | ------------- |
-| Store references to views | |
-| Add a view reference | |
-| Remove a view refence | |
-
 ## `MoodEvent`
 | Responsibilities | Collaborators |
 | ---------------- | ------------- |
-| N/A | N/A |
-| N/A | |
-| N/A | |
-
-## `MoodEventRepository extends GenericModelRepository`
-| Responsibilities | Collaborators |
-| ---------------- | ------------- |
-| N/A | N/A |
-| N/A | |
-| N/A | |
+| To store mood event data: emotion, social situation, date, photo URL, etc | |
 
 ## `User`
 | Responsibilities | Collaborators |
 | ---------------- | ------------- |
-| N/A | N/A |
-| N/A | |
-| N/A | |
-
-## `UserRepository extends GenericModelRepository`
-| Responsibilities | Collaborators |
-| ---------------- | ------------- |
-| N/A | N/A |
-| N/A | |
-| N/A | |
+| To store user data: username, date of joining, hashed password,etc | |
 
 ## `Follows`
 | Responsibilities | Collaborators |
@@ -49,7 +24,32 @@
 | N/A | |
 | N/A | |
 
-## `FollowsRepository extends GenericModelRepository`
+
+# Repositories
+
+## `GenericRepository`
+| Responsibilities | Collaborators |
+| ---------------- | ------------- |
+| Store references to views | |
+| Add a view reference | |
+| Remove a view refence | |
+
+## `MoodEventRepository extends GenericRepository`
+| Responsibilities | Collaborators |
+| ---------------- | ------------- |
+| To add a mood event to the database | `MoodEvent` |
+| To remove a mood event from the database | |
+| To update a mood event in the database | |
+| To get a mood event from the database | |
+
+## `UserRepository extends GenericRepository`
+| Responsibilities | Collaborators |
+| ---------------- | ------------- |
+| N/A | N/A |
+| N/A | |
+| N/A | |
+
+## `FollowsRepository extends GenericRepository`
 | Responsibilities | Collaborators |
 | ---------------- | ------------- |
 | N/A | N/A |
