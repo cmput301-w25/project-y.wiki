@@ -7,17 +7,17 @@
 
 # Models
 
-## `MoodEvent`
+### `MoodEvent`
 | Responsibilities | Collaborators |
 | ---------------- | ------------- |
 | To store mood event data: emotion, social situation, date, photo URL, etc | |
 
-## `User`
+### `User`
 | Responsibilities | Collaborators |
 | ---------------- | ------------- |
 | To store user data: username, date of joining, hashed password,etc | |
 
-## `Follows`
+### `Follows`
 | Responsibilities | Collaborators |
 | ---------------- | ------------- |
 | To store follower and followee for every follow | |
