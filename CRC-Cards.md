@@ -1,9 +1,11 @@
 # CRC Card Template
+
+### `ClassName`
 | Responsibilities | Collaborators |
 | ---------------- | ------------- |
-| N/A | N/A |
-| N/A | |
-| N/A | |
+| `Responsibility1` | `Collaborator1` |
+| `Responsibility2` | `Collaborator2` |
+| `Responsibility3` | |
 
 # Models
 
@@ -25,20 +27,20 @@
 # Model Listeners
 These interfaces are implemented by views. The repository calls these methods appropriately.
 
-## Interface `MoodEventListener`
+### Interface `MoodEventListener`
 | Responsibilities | Collaborators |
 | ---------------- | ------------- |
 | Take action when a mood event is added | `MoodEvent` |
 | Take action when a mood event is updated | |
 | Take action when a mood event is deleted | |
 
-## Interface `UserListener`
+### Interface `UserListener`
 | Responsibilities | Collaborators |
 | ---------------- | ------------- |
 | Take action when a user is added | `User` |
 | Take action when a user is updated | |
 
-## Interface `FollowsListener`
+### Interface `FollowsListener`
 | Responsibilities | Collaborators |
 | ---------------- | ------------- |
 | Take action when a follow is added | `Follows` |
@@ -46,14 +48,14 @@ These interfaces are implemented by views. The repository calls these methods ap
 
 # Repositories
 
-## `GenericRepository`
+### `GenericRepository`
 | Responsibilities | Collaborators |
 | ---------------- | ------------- |
 | Store references of listeners | |
 | Add a listener | |
 | Remove a listener | |
 
-## `MoodEventRepository extends GenericRepository`
+### `MoodEventRepository extends GenericRepository`
 | Responsibilities | Collaborators |
 | ---------------- | ------------- |
 | To add a mood event to the database | `MoodEvent` |
@@ -62,7 +64,7 @@ These interfaces are implemented by views. The repository calls these methods ap
 | To get mood event data from the database | |
 | Notify listeners when a mood event is added, updated, or deleted | |
 
-## `UserRepository extends GenericRepository`
+### `UserRepository extends GenericRepository`
 | Responsibilities | Collaborators |
 | ---------------- | ------------- |
 | To add a user to the database | `User` |
@@ -70,7 +72,7 @@ These interfaces are implemented by views. The repository calls these methods ap
 | To get user data from the database | |
 | Notify listeners when a user is added or updated | |
 
-## `FollowsRepository extends GenericRepository`
+### `FollowsRepository extends GenericRepository`
 | Responsibilities | Collaborators |
 | ---------------- | ------------- |
 | To add a follow to the database | `Follows` |
@@ -78,7 +80,7 @@ These interfaces are implemented by views. The repository calls these methods ap
 
 # Services
 
-## `SessionManager`
+### `SessionManager`
 | Responsibilities | Collaborators |
 | ---------------- | ------------- |
 | To sign up by creating a user | `User` |
@@ -87,27 +89,27 @@ These interfaces are implemented by views. The repository calls these methods ap
 | To provide logged in username | |
 | To log out | |
 
-
-## `AuthenticationManager`
+### `AuthenticationManager`
 | Responsibilities | Collaborators |
 | ---------------- | ------------- |
-| To hash a password | SessionManager |
-| To authenticate with the database, given a username and password| |
+| To hash a password | `SessionManager` |
+| To authenticate with the database given a username and password | |
 
 # Controllers
 
 # Views
 
-## `Generic View`
+### `GenericView`
 | Responsibilities | Collaborators |
 | ---------------- | ------------- |
-|To update UI when notified by the model|GenericModel|
-## `MainActivity`
+|To update UI when notified by the model|`GenericModel`|
+
+### `MainActivity`
 | Responsibilities | Collaborators |
 | ---------------- | ------------- |
-| To check if a participant is logged in.| SessionManager |
+| To check if a participant is logged in.| `SessionManager` |
 |If they are not, then navigate to login/sign up activity.||
-| Otherwise, navigate to the following list activity |FollowingListActivity  |
+| Otherwise, navigate to the following list activity |`FollowingListActivity`  |
 
 
 
