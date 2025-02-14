@@ -1,4 +1,4 @@
-# CRC Template
+# CRC Card Template
 | Responsibilities | Collaborators |
 | ---------------- | ------------- |
 | N/A | N/A |
