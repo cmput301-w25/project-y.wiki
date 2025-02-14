@@ -28,7 +28,7 @@
 
 
 # Model Listeners
-These interfaces are implemented by views. The repository calls these methods appropriately.
+Views implement these interfaces. The repository calls these methods appropriately.
 
 ### Interface `MoodEventListener`
 | Responsibilities | Collaborators |
@@ -96,9 +96,16 @@ These interfaces are implemented by views. The repository calls these methods ap
 | Responsibilities | Collaborators |
 | ---------------- | ------------- |
 | To hash a password | `SessionManager` |
-| To authenticate with the database given a username and password | |
+| To authenticate with the database, given a username and password | |
 
 # Controllers
+### `GenericController`
+| Responsibilities | Collaborators |
+| ---------------- | ------------- |
+|To handle events |`GenericModel`|
+| To relay appropriate information from user interface components to modify the model|`GenericView`|
+
+
 
 # Views
 
