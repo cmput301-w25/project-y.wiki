@@ -3,9 +3,9 @@
 ### `ClassName`
 | Responsibilities | Collaborators |
 | ---------------- | ------------- |
-| `Responsibility1` | `Collaborator1` |
-| `Responsibility2` | `Collaborator2` |
-| `Responsibility3` | |
+| R1 | `C1` |
+| R2 | `C2` |
+| R3 | `C3` |
 
 # Models
 
