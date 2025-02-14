@@ -12,17 +12,17 @@
 ### `MoodEvent`
 | Responsibilities | Collaborators |
 | ---------------- | ------------- |
-| To store mood event data: emotion, social situation, date, photo URL, etc | |
+| To store mood event data: emotion, social situation, date, photo URL, etc |Particpant |
 
-### `User`
+### `Participant`
 | Responsibilities | Collaborators |
 | ---------------- | ------------- |
-| To store user data: username, date of joining, hashed password, etc | |
+| To store user data: username, date of joining, hashed password, etc | Mood Event |
 
 ### `Follows`
 | Responsibilities | Collaborators |
 | ---------------- | ------------- |
-| To store follower and followee for every follow | |
+| To store follower and followee for every follow | Particpant|
 
 # Model Listeners
 These interfaces are implemented by views. The repository calls these methods appropriately.
