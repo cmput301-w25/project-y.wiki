@@ -17,7 +17,7 @@
 ### `User`
 | Responsibilities | Collaborators |
 | ---------------- | ------------- |
-| To store user data: username, date of joining, hashed password,etc | |
+| To store user data: username, date of joining, hashed password, etc | |
 
 ### `Follows`
 | Responsibilities | Collaborators |
