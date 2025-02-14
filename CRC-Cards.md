@@ -24,6 +24,9 @@
 | ---------------- | ------------- |
 | To store follower and followee for every follow | `User`|
 
+
+
+
 # Model Listeners
 These interfaces are implemented by views. The repository calls these methods appropriately.
 
