@@ -105,6 +105,13 @@ Views implement these interfaces. The repository calls these methods appropriate
 |To handle events |`GenericModel`|
 | To relay appropriate information from user interface components to modify the model|`GenericView`|
 
+### `MoodEventController`
+| Responsibilities | Collaborators |
+| ---------------- | ------------- |
+|Making, editing and deletion of mood events.|`MoodEvent`|
+|Manage filtering and sorting of mood events.|`MoodEventView`|
+|Sync offline-created mood events with the database||
+
 
 
 # Views
@@ -113,6 +120,22 @@ Views implement these interfaces. The repository calls these methods appropriate
 | Responsibilities | Collaborators |
 | ---------------- | ------------- |
 |To update UI when notified by the model|`GenericModel`|
+
+
+### `MoodEventView`
+| Responsibilities | Collaborators |
+| ---------------- | ------------- |
+|Display a list of mood events.|`MoodEvent`|
+|Show the details of a chosen mood event.|`MoodEventController`
+|Provide option to edit or delete a mood event|`MoodMapManager`
+|Filter mood events based on criteria||
+|Display a map of mood events with geolocation||
+
+### `MoodHistoryView`
+| Responsibilities | Collaborators |
+| ---------------- | ------------- |
+|Display a list of mood events|`MoodEventView`|
+|Allowing Filtering of mood history(By date,emotional state, etc)||
 
 ### `MainActivity`
 | Responsibilities | Collaborators |
