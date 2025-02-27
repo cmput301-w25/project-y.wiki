@@ -16,6 +16,7 @@
 [Second Meeting](https://github.com/cmput301-w25/project-y/wiki/Project-Meeting-2,-Feb-5,-2025)
 
 [Third Meeting](https://github.com/cmput301-w25/project-y/wiki/Project-Meeting-3,-Feb-12,-2025)
+
 [Forth Meeting](https://github.com/cmput301-w25/project-y/wiki/Project-Meeting-4,-Feb-26,-2025)
 
 # Project Milestones
