@@ -1,0 +1,4 @@
+- User stories are well documented and broken down into feasible tasks. However, the board doesn't indicate which User story will be done for halfway checkpoint
+- CRC cards are well done, include all crucial classes and collaborators.
+- The storyboard shows a clear flow of the application. The UI mockups, however, are not as detailed as the storyboard. 
+- Good usage of the kanban board. Team members are assigned to tasks. I think it would be a good idea to mention the issue in your commits so that the progress tracking is even better. 
