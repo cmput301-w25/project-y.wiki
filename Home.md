@@ -30,6 +30,7 @@
 ## Project Part 3: 
 
 - [UML](https://github.com/cmput301-w25/project-y/wiki/UML)
+- [Story Board Sequence]()
 
 
 
