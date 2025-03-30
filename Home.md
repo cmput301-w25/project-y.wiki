@@ -34,6 +34,7 @@
 
 ## Project Part 4: 
 - [UML](https://github.com/cmput301-w25/project-y/wiki/UML-%E2%80%90-Project-Part-4)
+- [Story Board Sequence](https://github.com/cmput301-w25/project-y/wiki/UI-And-Navigation-MockUp-%E2%80%90-Project-Part-4)
 
 
 
